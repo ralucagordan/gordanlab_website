@@ -266,6 +266,16 @@ body {
   border-color: #8f7f83;
 }
 
+.news-grid .news-image-top-crop {
+  object-fit: cover;
+  object-position: center top;
+}
+
+.news-grid .news-image-center-crop {
+  object-fit: cover;
+  object-position: center;
+}
+
 .page-banner {
   padding-top: 24px;
   padding-bottom: 24px;
@@ -337,6 +347,76 @@ body {
 
 .people-page .person-card:nth-child(even) {
   border-top-color: #8f7f83;
+}
+
+.alumni-section {
+  margin-top: 42px;
+  padding-top: 30px;
+  border-top: 2px solid var(--blue);
+}
+
+.alumni-section > h2 {
+  margin: 0 0 24px;
+  color: var(--blue-dark);
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.alumni-groups {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.alumni-group h3 {
+  margin: 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+  color: var(--blue-dark);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.alumni-group ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.alumni-group li {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.35;
+}
+
+.alumni-years {
+  color: var(--muted);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.alumni-graduate-group li strong::after {
+  margin-left: 5px;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.alumni-graduate-group li:nth-child(-n + 6) strong::after {
+  content: "— Postdoctoral fellow";
+}
+
+.alumni-graduate-group li:nth-child(n + 7):nth-child(-n + 19) strong::after {
+  content: "— PhD student";
+}
+
+.alumni-graduate-group li:nth-child(n + 20) strong::after {
+  content: "— MS student";
+}
+
+.alumni-group li p {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 15px;
 }
 
 .research-page .topic-grid {
@@ -664,6 +744,7 @@ footer {
   .people-page .people-grid {
     grid-template-columns: 1fr;
   }
+
 
   .site-name {
     width: 100%;
